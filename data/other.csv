@@ -52,7 +52,6 @@ name,source,gender,wikidata,type
 "Avenue Joseph Merlot",,,,way
 "Avenue Joseph Prévers",,,,way
 "Avenue Olympe Gilbart",,,,way
-"Avenue Pré-Aily",,,,way
 "Avenue Reine Élisabeth",,,,way
 "Avenue Sluysmans",,,,way
 "Avenue Victor Hugo",,,,way
@@ -92,6 +91,7 @@ name,source,gender,wikidata,type
 "Avenue du Hêtre",,,,way
 "Avenue du Luxembourg",,,,way
 "Avenue du Petit-Bourgogne",,,,way
+"Avenue du Pré-Aily",,,,way
 "Avenue du Progrès",,,,way
 "Avenue du Tennis",,,,way
 "Avenue du Théâtre de Verdure",,,,way
@@ -1141,6 +1141,7 @@ Rodgy-Thier,,,,way
 "Rue d'Italie",,,,way
 "Rue d'Omalius",,,,way
 "Rue d'Ougrée",,,,way
+"Rue de Beaufraipont",,,,way
 "Rue de Belle-Île",,,,way
 "Rue de Berghes",,,,way
 "Rue de Berloz",,,,way
@@ -1651,7 +1652,6 @@ Rodgy-Thier,,,,way
 "Rue du Haut-Pré",,,,way
 "Rue du Homvent",,,,way
 "Rue du Jardin Botanique",,,,way
-"Rue du Laminoir",,,,way
 "Rue du Laveu",,,,way
 "Rue du Limbourg",,,,way
 "Rue du Lombard",,,,way
